@@ -1,0 +1,33 @@
+# Python compilation
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments 
+venv/
+env/
+.env
+.venv/
+
+# IDE settings 
+.idea/
+.vscode/
+*.swp
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Isaac Sim / Logs
+*.log
+*.usd
+*.usda
+*.usdc
+
+# Model Checkpoints (IP Protection)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+models/
